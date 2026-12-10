@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 76" width="226" height="76">
+  <style>
+    .card { transition: transform 0.28s ease, filter 0.28s ease; cursor: pointer; }
+    .card:hover { transform: translateY(-3px); filter: drop-shadow(0 0 7px #E879F9); }
+    .ring { transform-origin: 36px 38px; animation: spinRing 8s linear infinite; }
+    @keyframes spinRing { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+  <defs>
+    <clipPath id="clip-social-resume">
+      <rect x="3" y="4" width="220" height="68" rx="16" />
+    </clipPath>
+    <linearGradient id="bg-social-resume" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04192B" />
+      <stop offset="100%" stop-color="#7E22CE" />
+    </linearGradient>
+    <linearGradient id="shimmer-social-resume" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="bubbleGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0.28" />
+    </radialGradient>
+  </defs>
+  <g class="card">
+    <rect x="3" y="4" width="220" height="68" rx="16" fill="url(#bg-social-resume)" stroke="#E879F9" stroke-width="1.6" />
+    <!-- Clipped subtle background bubbles & shimmer sweep (NEVER overflows or blocks text) -->
+    <g clip-path="url(#clip-social-resume)">
+      <rect x="-80" y="4" width="60" height="68" fill="url(#shimmer-social-resume)" transform="skewX(-18)">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 340,0" dur="4.8s" repeatCount="indefinite" />
+      </rect>
+
+  <!-- sb-social-resume: Rising Oxygen Bubble Stream (10 animated bubbles) -->
+  <g id="sb-social-resume-group">
+    <g transform="translate(55.04, 47.72)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -7.38,-54.77; 4.06,-121.72" dur="5.63s" begin="-5.34s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="5.63s" begin="-5.34s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.01" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.28" cy="-1.28" rx="1.28" ry="0.72" transform="rotate(-35 -1.28 -1.28)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(142.35, 64.99)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 23.70,-62.55; -13.03,-138.99" dur="3.40s" begin="-3.18s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="3.40s" begin="-3.18s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="1.66" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.53" cy="-0.53" rx="0.53" ry="0.30" transform="rotate(-35 -0.53 -0.53)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(47.37, 20.15)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 9.90,-42.37; -5.44,-94.15" dur="4.27s" begin="-0.89s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="4.27s" begin="-0.89s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.27" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.05" cy="-1.05" rx="1.05" ry="0.59" transform="rotate(-35 -1.05 -1.05)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(103.88, 35.81)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -1.40,-49.41; 0.77,-109.81" dur="5.77s" begin="-3.40s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="5.77s" begin="-3.40s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.08" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.67" cy="-0.67" rx="0.67" ry="0.38" transform="rotate(-35 -0.67 -0.67)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(163.65, 67.07)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -11.27,-63.48; 6.20,-141.07" dur="3.54s" begin="-3.10s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="3.54s" begin="-3.10s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.19" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.02" cy="-1.02" rx="1.02" ry="0.57" transform="rotate(-35 -1.02 -1.02)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(210.21, 21.56)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -2.16,-43.00; 1.19,-95.56" dur="5.09s" begin="-2.74s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="5.09s" begin="-2.74s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.16" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.33" cy="-1.33" rx="1.33" ry="0.75" transform="rotate(-35 -1.33 -1.33)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(168.71, 27.09)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 22.32,-45.49; -12.28,-101.09" dur="4.02s" begin="-2.26s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="4.02s" begin="-2.26s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.02" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.29" cy="-1.29" rx="1.29" ry="0.72" transform="rotate(-35 -1.29 -1.29)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(54.70, 58.52)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 6.80,-59.63; -3.74,-132.52" dur="5.75s" begin="-3.33s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="5.75s" begin="-3.33s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.33" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.06" cy="-1.06" rx="1.06" ry="0.60" transform="rotate(-35 -1.06 -1.06)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(44.38, 55.79)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -13.82,-58.40; 7.60,-129.79" dur="5.49s" begin="-0.14s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="5.49s" begin="-0.14s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="1.97" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.63" cy="-0.63" rx="0.63" ry="0.35" transform="rotate(-35 -0.63 -0.63)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(22.00, 28.56)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -11.94,-46.15; 6.56,-102.56" dur="5.27s" begin="-0.85s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.38;0.38;0" keyTimes="0;0.14;0.84;1" dur="5.27s" begin="-0.85s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="1.74" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.56" cy="-0.56" rx="0.56" ry="0.31" transform="rotate(-35 -0.56 -0.56)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+  </g>
+    </g>
+    <!-- Foreground Spinning Pearl Ring + Vector Brand Icon -->
+    <circle class="ring" cx="36" cy="38" r="21" fill="none" stroke="#E879F9" stroke-width="1.7" stroke-dasharray="10 6 4 6" />
+    <circle cx="36" cy="38" r="16.5" fill="#062238" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.45" />
+    <path d="M 29 26 H 39 L 44 31 V 47 H 29 Z" fill="#FFFFFF" /><path d="M 39 26 V 31 H 44" fill="#D8B4FE" /><line x1="32" y1="35" x2="41" y2="35" stroke="#7E22CE" stroke-width="1.8" /><line x1="32" y1="39" x2="41" y2="39" stroke="#7E22CE" stroke-width="1.8" /><line x1="32" y1="43" x2="38" y2="43" stroke="#7E22CE" stroke-width="1.8" />
+    <!-- Crisp Foreground Labels -->
+    <text x="68" y="32" fill="#E879F9" font-family="'DejaVu Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.2">RESUME</text>
+    <text x="68" y="51" fill="#FFFFFF" font-family="'DejaVu Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="bold">View Official PDF</text>
+  </g>
+</svg>

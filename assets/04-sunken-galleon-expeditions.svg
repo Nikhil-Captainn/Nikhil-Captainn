@@ -1,0 +1,1760 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 320" width="1400" height="320">
+  <defs>
+    <linearGradient id="shipOceanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020D1A" />
+      <stop offset="55%" stop-color="#062138" />
+      <stop offset="100%" stop-color="#010811" />
+    </linearGradient>
+    <radialGradient id="treasureGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bubbleGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.55" />
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="320" fill="url(#shipOceanGrad)" />
+  <path d="M 0 268 Q 360 245, 720 272 T 1400 258 L 1400 320 L 0 320 Z" fill="#01060D" />
+
+  <!-- 2D Anime Sunken Explorer Galleon -->
+  <g transform="translate(260, 225) rotate(-7)">
+    <line x1="-30" y1="-10" x2="-30" y2="-135" stroke="#78350F" stroke-width="6" />
+    <line x1="35" y1="-10" x2="35" y2="-115" stroke="#78350F" stroke-width="5" />
+    <path d="M -30 -125 Q 15 -105, 10 -65 Q -12 -72, -30 -62 Z" fill="#BAE6FD" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.2">
+      <animate attributeName="d" values="M -30 -125 Q 15 -105, 10 -65 Q -12 -72, -30 -62 Z; M -30 -125 Q 24 -102, 16 -63 Q -10 -70, -30 -62 Z; M -30 -125 Q 15 -105, 10 -65 Q -12 -72, -30 -62 Z" dur="4.2s" repeatCount="indefinite" />
+    </path>
+    <path d="M 35 -105 Q 72 -88, 66 -55 Q 48 -60, 35 -52 Z" fill="#BAE6FD" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.2" />
+    <path d="M -115 -18 L 105 -18 L 80 34 L -88 34 Z" fill="#451A03" stroke="#92400E" stroke-width="2" />
+    <path d="M -105 -4 L 98 -4" stroke="#D97706" stroke-width="2.5" />
+    <circle cx="-55" cy="12" r="7" fill="#FDE047"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite" /></circle>
+    <circle cx="-18" cy="12" r="7" fill="#38BDF8"><animate attributeName="opacity" values="1;0.5;1" dur="2.6s" repeatCount="indefinite" /></circle>
+    <circle cx="18" cy="12" r="7" fill="#FDE047"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite" /></circle>
+    <circle cx="54" cy="12" r="7" fill="#38BDF8"><animate attributeName="opacity" values="1;0.5;1" dur="2.6s" repeatCount="indefinite" /></circle>
+  </g>
+
+  <!-- Glowing Open Treasure Chest -->
+  <g transform="translate(1145, 245)">
+    <circle cx="0" cy="-16" r="68" fill="url(#treasureGlow)">
+      <animate attributeName="r" values="55;80;55" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <rect x="-34" y="-12" width="68" height="32" rx="5" fill="#78350F" stroke="#FBBF24" stroke-width="2" />
+    <path d="M -36 -12 C -36 -34, 36 -34, 36 -12 Z" fill="#92400E" stroke="#FBBF24" stroke-width="2" transform="rotate(-18 -34 -12)" />
+    <rect x="-8" y="-16" width="16" height="14" rx="3" fill="#FDE047" />
+  </g>
+
+  <!-- Detailed Anime Coral Cluster gal-coral-1 -->
+  <g id="gal-coral-1" transform="translate(95.00, 272.00) scale(0.90)">
+    <path d="M -45 0 C -55 -40, -85 -65, -75 -105 C -68 -125, -52 -115, -55 -92 C -45 -110, -25 -125, -22 -95 C -20 -70, -30 -40, -18 0 Z" fill="#F97316" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <path d="M -15 0 C -20 -55, -35 -95, -15 -135 C -5 -150, 12 -140, 2 -112 C 15 -130, 35 -120, 22 -90 C 12 -65, 5 -35, 10 0 Z" fill="#FDBA74" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <path d="M 18 0 C 28 -45, 55 -75, 72 -110 C 82 -125, 95 -112, 80 -88 C 92 -95, 105 -78, 86 -58 C 68 -40, 48 -20, 42 0 Z" fill="#F97316" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <circle cx="-73" cy="-106" r="4.5" fill="#FEF08A">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="2.28s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-23" cy="-97" r="4.5" fill="#FEF08A">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="2.23s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-13" cy="-135" r="4.5" fill="#FEF08A">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="2.44s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="21" cy="-92" r="4.5" fill="#FEF08A">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="3.56s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="73" cy="-110" r="4.5" fill="#FEF08A">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="3.74s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="86" cy="-60" r="4.5" fill="#FEF08A">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="2.49s" repeatCount="indefinite" />
+    </circle>
+    <path d="M -52 5 C -52 -32, 52 -32, 52 5 Z" fill="#FDBA74" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <path d="M -36 -4 Q -32 -18, -28 -4" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M -24 -4 Q -20 -18, -16 -4" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M -12 -4 Q -8 -18, -4 -4" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 0 -4 Q 4 -18, 8 -4" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 12 -4 Q 16 -18, 20 -4" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 24 -4 Q 28 -18, 32 -4" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 36 -4 Q 40 -18, 44 -4" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+  </g>
+  <!-- Detailed Anime Coral Cluster gal-coral-2 -->
+  <g id="gal-coral-2" transform="translate(1285.00, 268.00) scale(0.95)">
+    <path d="M -45 0 C -55 -40, -85 -65, -75 -105 C -68 -125, -52 -115, -55 -92 C -45 -110, -25 -125, -22 -95 C -20 -70, -30 -40, -18 0 Z" fill="#EC4899" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <path d="M -15 0 C -20 -55, -35 -95, -15 -135 C -5 -150, 12 -140, 2 -112 C 15 -130, 35 -120, 22 -90 C 12 -65, 5 -35, 10 0 Z" fill="#F9A8D4" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <path d="M 18 0 C 28 -45, 55 -75, 72 -110 C 82 -125, 95 -112, 80 -88 C 92 -95, 105 -78, 86 -58 C 68 -40, 48 -20, 42 0 Z" fill="#EC4899" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <circle cx="-73" cy="-106" r="4.5" fill="#67E8F9">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="3.68s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-23" cy="-97" r="4.5" fill="#67E8F9">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="3.65s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-13" cy="-135" r="4.5" fill="#67E8F9">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="2.50s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="21" cy="-92" r="4.5" fill="#67E8F9">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="3.20s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="73" cy="-110" r="4.5" fill="#67E8F9">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="3.17s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="86" cy="-60" r="4.5" fill="#67E8F9">
+      <animate attributeName="r" values="3.6;5.6;3.6" dur="3.77s" repeatCount="indefinite" />
+    </circle>
+    <path d="M -52 5 C -52 -32, 52 -32, 52 5 Z" fill="#F9A8D4" stroke="#0F172A" stroke-width="1.3" stroke-opacity="0.35" />
+    <path d="M -36 -4 Q -32 -18, -28 -4" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M -24 -4 Q -20 -18, -16 -4" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M -12 -4 Q -8 -18, -4 -4" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 0 -4 Q 4 -18, 8 -4" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 12 -4 Q 16 -18, 20 -4" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 24 -4 Q 28 -18, 32 -4" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+    <path d="M 36 -4 Q 40 -18, 44 -4" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" opacity="0.78" />
+  </g>
+  <!-- Scuttling 2D Anime Coral Crab (gal-crab) -->
+  <g id="gal-crab" transform="translate(460.00, 266.00)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 90,0; 0,0; -90,0; 0,0" dur="8.20s" repeatCount="indefinite" />
+      <g transform="scale(0.90)">
+        <g stroke="#DC2626" stroke-width="3.2" stroke-linecap="round" fill="none">
+          <path d="M -18 4 L -32 12 L -36 22"><animateTransform attributeName="transform" type="rotate" values="-8 -18 4; 8 -18 4; -8 -18 4" dur="0.45s" repeatCount="indefinite" /></path>
+          <path d="M -20 9 L -34 18 L -38 26"><animateTransform attributeName="transform" type="rotate" values="8 -20 9; -8 -20 9; 8 -20 9" dur="0.45s" repeatCount="indefinite" /></path>
+          <path d="M -16 13 L -28 22 L -30 29"><animateTransform attributeName="transform" type="rotate" values="-8 -16 13; 8 -16 13; -8 -16 13" dur="0.45s" repeatCount="indefinite" /></path>
+          <path d="M 18 4 L 32 12 L 36 22"><animateTransform attributeName="transform" type="rotate" values="8 18 4; -8 18 4; 8 18 4" dur="0.45s" repeatCount="indefinite" /></path>
+          <path d="M 20 9 L 34 18 L 38 26"><animateTransform attributeName="transform" type="rotate" values="-8 20 9; 8 20 9; -8 20 9" dur="0.45s" repeatCount="indefinite" /></path>
+          <path d="M 16 13 L 28 22 L 30 29"><animateTransform attributeName="transform" type="rotate" values="8 16 13; -8 16 13; 8 16 13" dur="0.45s" repeatCount="indefinite" /></path>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-10 -18 -4; 12 -18 -4; -10 -18 -4" dur="1.4s" repeatCount="indefinite" />
+          <path d="M -16 -2 L -28 -14" stroke="#EF4444" stroke-width="4" stroke-linecap="round" />
+          <path d="M -28 -14 C -40 -22, -38 -34, -26 -30 L -28 -21 L -20 -26 C -16 -18, -22 -12, -28 -14 Z" fill="#F87171" stroke="#991B1B" stroke-width="1.2" />
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="10 18 -4; -12 18 -4; 10 18 -4" dur="1.4s" repeatCount="indefinite" />
+          <path d="M 16 -2 L 28 -14" stroke="#EF4444" stroke-width="4" stroke-linecap="round" />
+          <path d="M 28 -14 C 40 -22, 38 -34, 26 -30 L 28 -21 L 20 -26 C 16 -18, 22 -12, 28 -14 Z" fill="#F87171" stroke="#991B1B" stroke-width="1.2" />
+        </g>
+        <ellipse cx="0" cy="4" rx="22" ry="14" fill="#EF4444" stroke="#991B1B" stroke-width="1.5" />
+        <ellipse cx="0" cy="1" rx="15" ry="7" fill="#FCA5A5" opacity="0.35" />
+        <line x1="-8" y1="-8" x2="-10" y2="-19" stroke="#DC2626" stroke-width="2.5" />
+        <line x1="8" y1="-8" x2="10" y2="-19" stroke="#DC2626" stroke-width="2.5" />
+        <circle cx="-10" cy="-20" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1" />
+        <circle cx="-10" cy="-20" r="2" fill="#0F172A" />
+        <circle cx="10" cy="-20" r="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1" />
+        <circle cx="10" cy="-20" r="2" fill="#0F172A" />
+        <path d="M -5 7 Q 0 11, 5 7" fill="none" stroke="#7F1D1D" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+  <!-- Graceful Gliding 2D Anime Sea Turtle (gal-turtle) -->
+  <g id="gal-turtle" transform="translate(1020.00, 75.00)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-1100.00,15; 0,-28; 450.00,10" dur="24.00s" begin="-10.08s" repeatCount="indefinite" />
+      <g transform=" scale(0.82)">
+        <path d="M -38 10 Q -56 22, -48 28 Q -36 22, -30 12 Z" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.3" />
+        <path d="M -38 -10 Q -56 -22, -48 -28 Q -36 -22, -30 -12 Z" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.3" />
+        <path d="M 8 14 Q 24 44, 4 50 Q -8 34, -4 15 Z" fill="#14B8A6" stroke="#0F172A" stroke-width="1.4">
+          <animateTransform attributeName="transform" type="rotate" values="-18 8 14; 22 8 14; -18 8 14" dur="2.4s" repeatCount="indefinite" />
+        </path>
+        <path d="M 8 -14 Q 24 -44, 4 -50 Q -8 -34, -4 -15 Z" fill="#14B8A6" stroke="#0F172A" stroke-width="1.4">
+          <animateTransform attributeName="transform" type="rotate" values="18 8 -14; -22 8 -14; 18 8 -14" dur="2.4s" repeatCount="indefinite" />
+        </path>
+        <path d="M 34 -8 C 52 -10, 62 -3, 62 0 C 62 3, 52 10, 34 8 Z" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.4" />
+        <circle cx="51" cy="-3.5" r="2.8" fill="#0F172A" />
+        <circle cx="52" cy="-4.3" r="1.0" fill="#FFFFFF" />
+        <ellipse cx="-2" cy="0" rx="38" ry="24" fill="#0F766E" stroke="#CCFBF1" stroke-width="2" />
+        <ellipse cx="-2" cy="0" rx="30" ry="18" fill="#115E59" />
+        <polygon points="-14,-8 -2,-13 10,-8 10,8 -2,13 -14,8" fill="#0D9488" stroke="#5EEAD4" stroke-width="1.5" />
+        <line x1="-2" y1="-13" x2="-2" y2="-23" stroke="#5EEAD4" stroke-width="1.4" />
+        <line x1="-2" y1="13" x2="-2" y2="23" stroke="#5EEAD4" stroke-width="1.4" />
+        <line x1="10" y1="-8" x2="26" y2="-14" stroke="#5EEAD4" stroke-width="1.4" />
+        <line x1="10" y1="8" x2="26" y2="14" stroke="#5EEAD4" stroke-width="1.4" />
+        <line x1="-14" y1="-8" x2="-28" y2="-14" stroke="#5EEAD4" stroke-width="1.4" />
+        <line x1="-14" y1="8" x2="-28" y2="14" stroke="#5EEAD4" stroke-width="1.4" />
+      </g>
+    </g>
+  </g>
+  <!-- gal: Animated 2D Anime Fish School (32 fish) -->
+  <g id="gal-school">
+    <g transform="translate(918.58, 216.55)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-998.58,0; -218.58,-17.63; 561.42,0" dur="16.87s" begin="-11.63s" repeatCount="indefinite" />
+        <g transform=" scale(0.57)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FF7A59">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.44s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFF3E0" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFF3E0" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FF7A59" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFF3E0" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFF3E0" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFF3E0" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(1106.97, 212.66)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="373.03,0; -406.97,-18.90; -1186.97,0" dur="20.27s" begin="-14.51s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.50)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#38BDF8">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.42s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#E0F2FE" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#E0F2FE" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#38BDF8" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#E0F2FE" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#E0F2FE" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#E0F2FE" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(359.29, 199.89)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-439.29,0; 340.71,-11.96; 1120.71,0" dur="22.21s" begin="-1.22s" repeatCount="indefinite" />
+        <g transform=" scale(0.51)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FACC15">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.57s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FEF9C3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FEF9C3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FACC15" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FEF9C3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FEF9C3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FEF9C3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(329.06, 71.68)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="1150.94,0; 370.94,-18.79; -409.06,0" dur="23.80s" begin="-20.49s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.91)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#F472B6">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.56s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FCE7F3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FCE7F3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#F472B6" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FCE7F3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FCE7F3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FCE7F3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(211.53, 86.16)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-291.53,0; 488.47,-17.94; 1268.47,0" dur="23.14s" begin="-17.84s" repeatCount="indefinite" />
+        <g transform=" scale(0.42)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#2DD4BF">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.48s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#CCFBF1" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#CCFBF1" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#CCFBF1" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#CCFBF1" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#CCFBF1" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(266.25, 63.43)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="1213.75,0; 433.75,-13.35; -346.25,0" dur="15.06s" begin="-7.83s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.55)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FB923C">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.53s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFEDD5" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFEDD5" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FB923C" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFEDD5" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFEDD5" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFEDD5" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(405.90, 191.48)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-485.90,0; 294.10,-9.02; 1074.10,0" dur="16.12s" begin="-1.46s" repeatCount="indefinite" />
+        <g transform=" scale(0.95)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FF7A59">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.65s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFF3E0" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFF3E0" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FF7A59" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFF3E0" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFF3E0" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFF3E0" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(597.49, 120.99)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="882.51,0; 102.51,-21.89; -677.49,0" dur="24.11s" begin="-20.22s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.57)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#38BDF8">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.60s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#E0F2FE" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#E0F2FE" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#38BDF8" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#E0F2FE" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#E0F2FE" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#E0F2FE" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(469.19, 78.58)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-549.19,0; 230.81,-18.58; 1010.81,0" dur="27.14s" begin="-21.87s" repeatCount="indefinite" />
+        <g transform=" scale(0.60)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FACC15">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.45s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FEF9C3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FEF9C3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FACC15" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FEF9C3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FEF9C3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FEF9C3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(1293.47, 174.37)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="186.53,0; -593.47,-17.82; -1373.47,0" dur="18.69s" begin="-4.66s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.82)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#F472B6">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.37s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FCE7F3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FCE7F3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#F472B6" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FCE7F3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FCE7F3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FCE7F3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(890.60, 160.07)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-970.60,0; -190.60,-8.15; 589.40,0" dur="19.01s" begin="-16.74s" repeatCount="indefinite" />
+        <g transform=" scale(0.85)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#2DD4BF">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.47s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#CCFBF1" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#CCFBF1" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#CCFBF1" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#CCFBF1" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#CCFBF1" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(213.79, 141.27)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="1266.21,0; 486.21,-21.53; -293.79,0" dur="24.33s" begin="-22.77s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.91)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FB923C">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.36s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFEDD5" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFEDD5" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FB923C" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFEDD5" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFEDD5" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFEDD5" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(512.55, 85.17)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-592.55,0; 187.45,-12.37; 967.45,0" dur="17.93s" begin="-4.54s" repeatCount="indefinite" />
+        <g transform=" scale(0.54)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FF7A59">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.39s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFF3E0" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFF3E0" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FF7A59" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFF3E0" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFF3E0" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFF3E0" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(389.31, 217.56)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="1090.69,0; 310.69,-14.01; -469.31,0" dur="24.04s" begin="-8.55s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.73)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#38BDF8">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.61s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#E0F2FE" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#E0F2FE" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#38BDF8" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#E0F2FE" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#E0F2FE" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#E0F2FE" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(160.88, 60.75)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-240.88,0; 539.12,-21.42; 1319.12,0" dur="22.73s" begin="-19.01s" repeatCount="indefinite" />
+        <g transform=" scale(0.54)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FACC15">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.44s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FEF9C3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FEF9C3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FACC15" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FEF9C3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FEF9C3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FEF9C3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(1111.25, 51.63)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="368.75,0; -411.25,-11.59; -1191.25,0" dur="21.96s" begin="-1.82s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.77)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#F472B6">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.43s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FCE7F3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FCE7F3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#F472B6" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FCE7F3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FCE7F3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FCE7F3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(319.90, 125.83)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-399.90,0; 380.10,-10.91; 1160.10,0" dur="26.03s" begin="-16.73s" repeatCount="indefinite" />
+        <g transform=" scale(0.84)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#2DD4BF">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.50s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#CCFBF1" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#CCFBF1" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#CCFBF1" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#CCFBF1" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#CCFBF1" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(906.49, 80.92)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="573.51,0; -206.49,-10.76; -986.49,0" dur="20.09s" begin="-13.41s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.60)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FB923C">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.50s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFEDD5" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFEDD5" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FB923C" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFEDD5" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFEDD5" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFEDD5" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(493.86, 81.28)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-573.86,0; 206.14,-9.42; 986.14,0" dur="17.36s" begin="-7.20s" repeatCount="indefinite" />
+        <g transform=" scale(0.73)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FF7A59">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.59s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFF3E0" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFF3E0" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FF7A59" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFF3E0" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFF3E0" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFF3E0" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(1092.03, 55.14)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="387.97,0; -392.03,-14.86; -1172.03,0" dur="19.99s" begin="-9.82s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.72)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#38BDF8">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.54s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#E0F2FE" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#E0F2FE" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#38BDF8" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#E0F2FE" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#E0F2FE" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#E0F2FE" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(1230.01, 214.27)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-1310.01,0; -530.01,-17.26; 249.99,0" dur="16.05s" begin="-7.14s" repeatCount="indefinite" />
+        <g transform=" scale(0.95)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FACC15">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.59s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FEF9C3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FEF9C3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FACC15" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FEF9C3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FEF9C3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FEF9C3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(792.05, 208.11)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="687.95,0; -92.05,-14.46; -872.05,0" dur="22.72s" begin="-19.60s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.72)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#F472B6">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.48s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FCE7F3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FCE7F3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#F472B6" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FCE7F3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FCE7F3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FCE7F3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(484.60, 127.97)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-564.60,0; 215.40,-13.52; 995.40,0" dur="16.94s" begin="-1.95s" repeatCount="indefinite" />
+        <g transform=" scale(0.72)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#2DD4BF">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.35s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#CCFBF1" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#CCFBF1" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#CCFBF1" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#CCFBF1" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#CCFBF1" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(768.17, 211.92)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="711.83,0; -68.17,-18.14; -848.17,0" dur="28.60s" begin="-2.92s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.72)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FB923C">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.47s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFEDD5" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFEDD5" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FB923C" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFEDD5" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFEDD5" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFEDD5" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(105.66, 172.26)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-185.66,0; 594.34,-15.03; 1374.34,0" dur="17.39s" begin="-1.52s" repeatCount="indefinite" />
+        <g transform=" scale(0.92)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FF7A59">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.42s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFF3E0" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFF3E0" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FF7A59" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFF3E0" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFF3E0" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFF3E0" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(563.68, 128.60)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="916.32,0; 136.32,-8.07; -643.68,0" dur="15.04s" begin="-10.43s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.78)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#38BDF8">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.38s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#E0F2FE" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#E0F2FE" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#38BDF8" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#E0F2FE" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#E0F2FE" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#E0F2FE" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(644.15, 150.74)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-724.15,0; 55.85,-18.89; 835.85,0" dur="26.45s" begin="-14.76s" repeatCount="indefinite" />
+        <g transform=" scale(0.92)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FACC15">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.48s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FEF9C3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FEF9C3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FACC15" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FEF9C3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FEF9C3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FEF9C3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(226.75, 75.59)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="1253.25,0; 473.25,-20.80; -306.75,0" dur="19.27s" begin="-4.85s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.77)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#F472B6">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.58s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FCE7F3" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FCE7F3" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#F472B6" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FCE7F3" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FCE7F3" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FCE7F3" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(838.55, 126.08)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-918.55,0; -138.55,-8.63; 641.45,0" dur="24.75s" begin="-19.79s" repeatCount="indefinite" />
+        <g transform=" scale(0.53)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#2DD4BF">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.48s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#CCFBF1" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#CCFBF1" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#CCFBF1" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#CCFBF1" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#CCFBF1" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(660.14, 227.15)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="819.86,0; 39.86,-12.67; -740.14,0" dur="21.93s" begin="-2.01s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.82)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FB923C">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.35s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFEDD5" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFEDD5" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FB923C" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFEDD5" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFEDD5" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFEDD5" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(192.20, 103.15)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-272.20,0; 507.80,-20.40; 1287.80,0" dur="25.18s" begin="-3.44s" repeatCount="indefinite" />
+        <g transform=" scale(0.73)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#FF7A59">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.47s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#FFF3E0" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#FFF3E0" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#FF7A59" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#FFF3E0" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#FFF3E0" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#1E293B" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#FFF3E0" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(314.37, 207.51)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="1165.63,0; 385.63,-16.43; -394.37,0" dur="22.87s" begin="-3.03s" repeatCount="indefinite" />
+        <g transform="scale(-1, 1) scale(0.46)">
+          <polygon points="-22,0 -36,-11 -32,0 -36,11" fill="#38BDF8">
+            <animateTransform attributeName="transform" type="skewY" values="-12;12;-12" dur="0.54s" repeatCount="indefinite" />
+          </polygon>
+          <path d="M -8 -11 Q 2 -21, 10 -10 Z" fill="#E0F2FE" opacity="0.9" />
+          <path d="M -4 10 Q 3 18, 9 9 Z" fill="#E0F2FE" opacity="0.9" />
+          <ellipse cx="0" cy="0" rx="22" ry="11" fill="#38BDF8" stroke="#0F172A" stroke-width="1.2" stroke-opacity="0.3" />
+          <path d="M -4 -10 Q -1 0, -4 10 L 2 10 Q 5 0, 2 -10 Z" fill="#E0F2FE" opacity="0.92" />
+          <path d="M 8 -8 Q 10 0, 8 8 L 12 7 Q 14 0, 12 -7 Z" fill="#E0F2FE" opacity="0.92" />
+          <circle cx="14" cy="-2.5" r="3.2" fill="#FFFFFF" />
+          <circle cx="14.8" cy="-2.5" r="1.9" fill="#0F172A" />
+          <circle cx="15.4" cy="-3.2" r="0.8" fill="#FFFFFF" />
+          <ellipse cx="3" cy="3" rx="5" ry="2.8" fill="#E0F2FE" opacity="0.85">
+            <animateTransform attributeName="transform" type="rotate" values="-20 3 3; 25 3 3; -20 3 3" dur="0.5s" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+      </g>
+    </g>
+  </g>
+  <!-- gal: Bioluminescent Plankton Motes (40) -->
+  <g id="gal-sparks">
+    <g transform="translate(229.76, 259.91)">
+      <circle cx="0" cy="0" r="1.86" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.88s" begin="-1.05s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -4.46,-8.94; 0,0" dur="4.62s" begin="-1.05s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(280.04, 134.95)">
+      <circle cx="0" cy="0" r="2.37" fill="#5EEAD4">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.37s" begin="-1.16s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -15.04,-22.74; 0,0" dur="5.40s" begin="-1.16s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(362.35, 181.25)">
+      <circle cx="0" cy="0" r="1.91" fill="#FDE047">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.25s" begin="-2.31s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 7.61,-16.36; 0,0" dur="5.20s" begin="-2.31s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(936.88, 129.72)">
+      <circle cx="0" cy="0" r="2.39" fill="#E879F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.76s" begin="-2.32s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -13.63,-8.37; 0,0" dur="9.22s" begin="-2.32s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(677.42, 138.59)">
+      <circle cx="0" cy="0" r="1.22" fill="#7DD3FC">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.25s" begin="-1.67s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 10.63,-10.89; 0,0" dur="8.39s" begin="-1.67s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(587.06, 252.28)">
+      <circle cx="0" cy="0" r="1.34" fill="#34D399">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="4.17s" begin="-3.42s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 12.15,-12.76; 0,0" dur="6.67s" begin="-3.42s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1361.48, 202.00)">
+      <circle cx="0" cy="0" r="2.52" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="6.07s" begin="-0.40s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 14.57,-18.28; 0,0" dur="9.72s" begin="-0.40s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1210.60, 37.08)">
+      <circle cx="0" cy="0" r="1.81" fill="#5EEAD4">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.40s" begin="-2.76s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0.67,-9.85; 0,0" dur="5.45s" begin="-2.76s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(735.22, 104.79)">
+      <circle cx="0" cy="0" r="1.85" fill="#FDE047">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.47s" begin="-1.21s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -14.06,-23.08; 0,0" dur="5.56s" begin="-1.21s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1199.39, 113.30)">
+      <circle cx="0" cy="0" r="2.79" fill="#E879F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="4.05s" begin="-1.79s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 2.73,-16.08; 0,0" dur="6.48s" begin="-1.79s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(520.34, 145.44)">
+      <circle cx="0" cy="0" r="1.77" fill="#7DD3FC">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.66s" begin="-0.42s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 6.79,-12.04; 0,0" dur="5.85s" begin="-0.42s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(731.02, 273.43)">
+      <circle cx="0" cy="0" r="1.99" fill="#34D399">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.90s" begin="-2.09s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -3.35,-20.96; 0,0" dur="6.25s" begin="-2.09s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1037.87, 117.08)">
+      <circle cx="0" cy="0" r="2.13" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.98s" begin="-0.36s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 13.88,-12.55; 0,0" dur="6.36s" begin="-0.36s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1294.34, 161.86)">
+      <circle cx="0" cy="0" r="1.56" fill="#5EEAD4">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.37s" begin="-3.33s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -15.81,-14.18; 0,0" dur="5.40s" begin="-3.33s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1338.57, 241.02)">
+      <circle cx="0" cy="0" r="1.98" fill="#FDE047">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.15s" begin="-3.01s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 5.33,-20.43; 0,0" dur="5.05s" begin="-3.01s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(490.58, 208.70)">
+      <circle cx="0" cy="0" r="1.74" fill="#E879F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.89s" begin="-0.70s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -2.97,-21.56; 0,0" dur="4.62s" begin="-0.70s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1074.32, 275.53)">
+      <circle cx="0" cy="0" r="1.59" fill="#7DD3FC">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.10s" begin="-2.36s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -14.60,-17.85; 0,0" dur="4.96s" begin="-2.36s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(123.86, 174.66)">
+      <circle cx="0" cy="0" r="1.46" fill="#34D399">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.62s" begin="-1.54s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 13.23,-10.47; 0,0" dur="4.19s" begin="-1.54s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1031.90, 254.23)">
+      <circle cx="0" cy="0" r="1.45" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.74s" begin="-2.47s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -3.77,-14.95; 0,0" dur="5.98s" begin="-2.47s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(912.40, 203.32)">
+      <circle cx="0" cy="0" r="2.66" fill="#5EEAD4">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.67s" begin="-2.36s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -2.82,-15.11; 0,0" dur="9.07s" begin="-2.36s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1146.64, 34.81)">
+      <circle cx="0" cy="0" r="1.49" fill="#FDE047">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.51s" begin="-1.49s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 3.59,-20.91; 0,0" dur="5.61s" begin="-1.49s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1260.76, 106.87)">
+      <circle cx="0" cy="0" r="1.93" fill="#E879F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="6.22s" begin="-5.45s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -11.74,-14.19; 0,0" dur="9.95s" begin="-5.45s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(596.00, 275.61)">
+      <circle cx="0" cy="0" r="1.77" fill="#7DD3FC">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="6.10s" begin="-3.11s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 2.56,-18.97; 0,0" dur="9.76s" begin="-3.11s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1019.88, 46.35)">
+      <circle cx="0" cy="0" r="2.22" fill="#34D399">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.22s" begin="-1.52s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -16.19,-16.00; 0,0" dur="8.36s" begin="-1.52s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(548.60, 41.49)">
+      <circle cx="0" cy="0" r="2.29" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="4.32s" begin="-1.33s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 17.10,-21.01; 0,0" dur="6.91s" begin="-1.33s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(645.42, 42.26)">
+      <circle cx="0" cy="0" r="2.41" fill="#5EEAD4">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.73s" begin="-5.46s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 8.03,-19.38; 0,0" dur="9.17s" begin="-5.46s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1090.18, 117.55)">
+      <circle cx="0" cy="0" r="1.53" fill="#FDE047">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.77s" begin="-2.70s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 12.72,-18.44; 0,0" dur="4.44s" begin="-2.70s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1376.05, 184.62)">
+      <circle cx="0" cy="0" r="1.80" fill="#E879F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.48s" begin="-1.98s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 16.17,-21.07; 0,0" dur="8.77s" begin="-1.98s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(22.01, 37.64)">
+      <circle cx="0" cy="0" r="2.70" fill="#7DD3FC">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.95s" begin="-5.67s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -17.53,-17.04; 0,0" dur="9.52s" begin="-5.67s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1361.43, 215.19)">
+      <circle cx="0" cy="0" r="1.60" fill="#34D399">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.54s" begin="-5.21s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 6.84,-20.54; 0,0" dur="8.86s" begin="-5.21s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(502.66, 250.29)">
+      <circle cx="0" cy="0" r="2.48" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.77s" begin="-0.25s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10.94,-20.38; 0,0" dur="4.44s" begin="-0.25s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(914.63, 201.46)">
+      <circle cx="0" cy="0" r="2.68" fill="#5EEAD4">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.77s" begin="-0.22s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 9.19,-20.08; 0,0" dur="4.43s" begin="-0.22s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(929.15, 71.16)">
+      <circle cx="0" cy="0" r="2.72" fill="#FDE047">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="5.67s" begin="-2.25s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -6.27,-16.47; 0,0" dur="9.06s" begin="-2.25s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1216.74, 136.23)">
+      <circle cx="0" cy="0" r="1.54" fill="#E879F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="4.24s" begin="-0.40s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -5.32,-23.04; 0,0" dur="6.78s" begin="-0.40s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(373.39, 234.90)">
+      <circle cx="0" cy="0" r="1.93" fill="#7DD3FC">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="4.95s" begin="-0.09s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 13.92,-8.18; 0,0" dur="7.93s" begin="-0.09s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(244.64, 275.56)">
+      <circle cx="0" cy="0" r="1.81" fill="#34D399">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="4.77s" begin="-1.59s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10.77,-18.56; 0,0" dur="7.63s" begin="-1.59s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(715.04, 139.00)">
+      <circle cx="0" cy="0" r="1.77" fill="#67E8F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="4.79s" begin="-3.26s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 3.53,-7.94; 0,0" dur="7.67s" begin="-3.26s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(173.17, 179.70)">
+      <circle cx="0" cy="0" r="1.25" fill="#5EEAD4">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="6.35s" begin="-1.02s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -3.35,-19.56; 0,0" dur="10.16s" begin="-1.02s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(1250.80, 53.24)">
+      <circle cx="0" cy="0" r="2.26" fill="#FDE047">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="3.34s" begin="-2.53s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; 2.71,-7.64; 0,0" dur="5.35s" begin="-2.53s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <g transform="translate(929.83, 243.58)">
+      <circle cx="0" cy="0" r="2.57" fill="#E879F9">
+        <animate attributeName="opacity" values="0.12;0.95;0.12" dur="2.67s" begin="-1.16s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,0; -7.29,-6.18; 0,0" dur="4.28s" begin="-1.16s" repeatCount="indefinite" />
+      </circle>
+    </g>
+  </g>
+  <!-- gal-bubbles: Rising Oxygen Bubble Stream (82 animated bubbles) -->
+  <g id="gal-bubbles-group">
+    <g transform="translate(1022.67, 123.39)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 1.55,-82.52; -0.85,-183.39" dur="7.36s" begin="-0.98s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.36s" begin="-0.98s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.53" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.41" cy="-2.41" rx="2.41" ry="1.36" transform="rotate(-35 -2.41 -2.41)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1073.92, 210.68)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -15.84,-121.81; 8.71,-270.68" dur="12.28s" begin="-5.14s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.28s" begin="-5.14s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.67" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.46" cy="-2.46" rx="2.46" ry="1.38" transform="rotate(-35 -2.46 -2.46)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1154.97, 42.88)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10.54,-46.29; 5.80,-102.88" dur="8.18s" begin="-0.13s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.18s" begin="-0.13s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.90" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.57" cy="-1.57" rx="1.57" ry="0.88" transform="rotate(-35 -1.57 -1.57)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(863.48, 55.62)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -2.09,-52.03; 1.15,-115.62" dur="12.24s" begin="-7.89s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.24s" begin="-7.89s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.63" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.80" cy="-1.80" rx="1.80" ry="1.01" transform="rotate(-35 -1.80 -1.80)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1180.41, 124.25)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -8.60,-82.91; 4.73,-184.25" dur="9.88s" begin="-4.14s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.88s" begin="-4.14s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.52" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.41" cy="-2.41" rx="2.41" ry="1.35" transform="rotate(-35 -2.41 -2.41)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(299.67, 195.02)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -22.65,-114.76; 12.46,-255.02" dur="12.41s" begin="-8.02s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.41s" begin="-8.02s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="8.26" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.64" cy="-2.64" rx="2.64" ry="1.49" transform="rotate(-35 -2.64 -2.64)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1229.95, 220.31)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -20.83,-126.14; 11.46,-280.31" dur="8.38s" begin="-1.90s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.38s" begin="-1.90s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.04" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.97" cy="-0.97" rx="0.97" ry="0.55" transform="rotate(-35 -0.97 -0.97)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(732.86, 32.23)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -13.97,-41.50; 7.68,-92.23" dur="9.70s" begin="-4.14s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.70s" begin="-4.14s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.90" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.25" cy="-1.25" rx="1.25" ry="0.70" transform="rotate(-35 -1.25 -1.25)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1335.84, 212.85)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 15.83,-122.78; -8.70,-272.85" dur="10.51s" begin="-6.97s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.51s" begin="-6.97s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="8.30" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.66" cy="-2.66" rx="2.66" ry="1.49" transform="rotate(-35 -2.66 -2.66)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(984.13, 144.01)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10.69,-91.80; 5.88,-204.01" dur="10.08s" begin="-8.43s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.08s" begin="-8.43s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="6.72" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.15" cy="-2.15" rx="2.15" ry="1.21" transform="rotate(-35 -2.15 -2.15)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(302.64, 200.98)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 20.39,-117.44; -11.21,-260.98" dur="11.57s" begin="-10.56s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="11.57s" begin="-10.56s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.85" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.51" cy="-2.51" rx="2.51" ry="1.41" transform="rotate(-35 -2.51 -2.51)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1064.13, 103.95)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 14.46,-73.78; -7.95,-163.95" dur="7.20s" begin="-6.30s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.20s" begin="-6.30s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.19" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.34" cy="-1.34" rx="1.34" ry="0.75" transform="rotate(-35 -1.34 -1.34)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1125.67, 260.44)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -7.68,-144.20; 4.22,-320.44" dur="12.49s" begin="-10.75s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.49s" begin="-10.75s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.47" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.79" cy="-0.79" rx="0.79" ry="0.45" transform="rotate(-35 -0.79 -0.79)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(62.22, 133.80)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -13.15,-87.21; 7.23,-193.80" dur="8.55s" begin="-6.74s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.55s" begin="-6.74s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="8.06" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.58" cy="-2.58" rx="2.58" ry="1.45" transform="rotate(-35 -2.58 -2.58)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1333.78, 71.73)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -12.81,-59.28; 7.05,-131.73" dur="10.56s" begin="-8.56s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.56s" begin="-8.56s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.33" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.06" cy="-1.06" rx="1.06" ry="0.60" transform="rotate(-35 -1.06 -1.06)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(682.32, 63.71)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -8.70,-55.67; 4.79,-123.71" dur="8.65s" begin="-2.83s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.65s" begin="-2.83s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.14" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.28" cy="-2.28" rx="2.28" ry="1.28" transform="rotate(-35 -2.28 -2.28)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(80.92, 226.55)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -16.05,-128.95; 8.83,-286.55" dur="11.46s" begin="-7.47s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="11.46s" begin="-7.47s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.84" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.23" cy="-1.23" rx="1.23" ry="0.69" transform="rotate(-35 -1.23 -1.23)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(177.28, 104.17)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 17.01,-73.88; -9.36,-164.17" dur="7.34s" begin="-3.26s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.34s" begin="-3.26s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.99" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.92" cy="-1.92" rx="1.92" ry="1.08" transform="rotate(-35 -1.92 -1.92)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(179.80, 130.77)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -19.75,-85.85; 10.86,-190.77" dur="10.00s" begin="-4.03s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.00s" begin="-4.03s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.79" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.53" cy="-1.53" rx="1.53" ry="0.86" transform="rotate(-35 -1.53 -1.53)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(892.10, 209.70)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -21.28,-121.37; 11.71,-269.70" dur="7.14s" begin="-5.83s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.14s" begin="-5.83s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="6.11" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.95" cy="-1.95" rx="1.95" ry="1.10" transform="rotate(-35 -1.95 -1.95)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(845.39, 180.96)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 22.17,-108.43; -12.20,-240.96" dur="5.52s" begin="-5.24s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="5.52s" begin="-5.24s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.28" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.05" cy="-1.05" rx="1.05" ry="0.59" transform="rotate(-35 -1.05 -1.05)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(522.24, 170.06)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 18.24,-103.53; -10.03,-230.06" dur="7.74s" begin="-4.34s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.74s" begin="-4.34s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.69" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.18" cy="-1.18" rx="1.18" ry="0.66" transform="rotate(-35 -1.18 -1.18)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(713.94, 37.08)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -7.60,-43.69; 4.18,-97.08" dur="10.56s" begin="-6.94s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.56s" begin="-6.94s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.31" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.38" cy="-1.38" rx="1.38" ry="0.78" transform="rotate(-35 -1.38 -1.38)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1126.46, 245.84)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 23.98,-137.63; -13.19,-305.84" dur="10.99s" begin="-9.85s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.99s" begin="-9.85s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.13" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.00" cy="-1.00" rx="1.00" ry="0.56" transform="rotate(-35 -1.00 -1.00)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(898.15, 141.61)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 12.42,-90.73; -6.83,-201.61" dur="11.82s" begin="-5.70s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="11.82s" begin="-5.70s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.81" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.54" cy="-1.54" rx="1.54" ry="0.87" transform="rotate(-35 -1.54 -1.54)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(124.59, 163.15)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 11.89,-100.42; -6.54,-223.15" dur="7.52s" begin="-2.29s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.52s" begin="-2.29s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.11" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.64" cy="-1.64" rx="1.64" ry="0.92" transform="rotate(-35 -1.64 -1.64)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(314.78, 78.91)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10.13,-62.51; 5.57,-138.91" dur="7.24s" begin="-1.57s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.24s" begin="-1.57s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="8.34" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.67" cy="-2.67" rx="2.67" ry="1.50" transform="rotate(-35 -2.67 -2.67)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(451.89, 73.92)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 11.61,-60.26; -6.38,-133.92" dur="12.12s" begin="-10.56s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.12s" begin="-10.56s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.49" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.12" cy="-1.12" rx="1.12" ry="0.63" transform="rotate(-35 -1.12 -1.12)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(803.52, 147.51)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -15.00,-93.38; 8.25,-207.51" dur="12.12s" begin="-7.90s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.12s" begin="-7.90s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.10" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.67" cy="-0.67" rx="0.67" ry="0.38" transform="rotate(-35 -0.67 -0.67)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1299.59, 68.64)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -13.53,-57.89; 7.44,-128.64" dur="7.60s" begin="-1.03s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.60s" begin="-1.03s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.21" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.31" cy="-2.31" rx="2.31" ry="1.30" transform="rotate(-35 -2.31 -2.31)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(273.43, 169.87)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 12.01,-103.44; -6.61,-229.87" dur="9.60s" begin="-5.24s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.60s" begin="-5.24s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.33" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.38" cy="-1.38" rx="1.38" ry="0.78" transform="rotate(-35 -1.38 -1.38)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(333.38, 173.54)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -15.37,-105.09; 8.46,-233.54" dur="6.55s" begin="-0.78s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.55s" begin="-0.78s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="6.29" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.01" cy="-2.01" rx="2.01" ry="1.13" transform="rotate(-35 -2.01 -2.01)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(333.62, 213.74)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -4.91,-123.18; 2.70,-273.74" dur="8.92s" begin="-1.93s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.92s" begin="-1.93s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.12" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.00" cy="-1.00" rx="1.00" ry="0.56" transform="rotate(-35 -1.00 -1.00)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(878.22, 62.60)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 19.16,-55.17; -10.54,-122.60" dur="6.71s" begin="-5.19s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.71s" begin="-5.19s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.90" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.53" cy="-2.53" rx="2.53" ry="1.42" transform="rotate(-35 -2.53 -2.53)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(759.85, 158.52)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -19.85,-98.33; 10.92,-218.52" dur="7.14s" begin="-1.95s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.14s" begin="-1.95s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.10" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.31" cy="-1.31" rx="1.31" ry="0.74" transform="rotate(-35 -1.31 -1.31)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(114.92, 173.00)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10.54,-104.85; 5.80,-233.00" dur="12.43s" begin="-4.54s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.43s" begin="-4.54s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.25" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.32" cy="-2.32" rx="2.32" ry="1.30" transform="rotate(-35 -2.32 -2.32)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1041.31, 165.84)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 1.33,-101.63; -0.73,-225.84" dur="10.82s" begin="-10.68s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.82s" begin="-10.68s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.51" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.40" cy="-2.40" rx="2.40" ry="1.35" transform="rotate(-35 -2.40 -2.40)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(612.16, 223.83)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -20.33,-127.72; 11.18,-283.83" dur="8.37s" begin="-0.31s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.37s" begin="-0.31s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.13" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.00" cy="-1.00" rx="1.00" ry="0.56" transform="rotate(-35 -1.00 -1.00)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1241.54, 195.57)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -9.35,-115.01; 5.14,-255.57" dur="8.07s" begin="-7.90s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.07s" begin="-7.90s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.63" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.48" cy="-1.48" rx="1.48" ry="0.83" transform="rotate(-35 -1.48 -1.48)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(706.79, 77.90)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 1.08,-62.06; -0.59,-137.90" dur="5.81s" begin="-0.55s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="5.81s" begin="-0.55s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.67" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.86" cy="-0.86" rx="0.86" ry="0.48" transform="rotate(-35 -0.86 -0.86)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(592.01, 131.21)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -15.85,-86.05; 8.72,-191.21" dur="6.64s" begin="-4.92s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.64s" begin="-4.92s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.93" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.94" cy="-0.94" rx="0.94" ry="0.53" transform="rotate(-35 -0.94 -0.94)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1224.56, 211.11)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -12.46,-122.00; 6.85,-271.11" dur="11.37s" begin="-10.44s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="11.37s" begin="-10.44s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.24" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.72" cy="-0.72" rx="0.72" ry="0.40" transform="rotate(-35 -0.72 -0.72)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(568.84, 232.16)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -1.07,-131.47; 0.59,-292.16" dur="6.94s" begin="-1.29s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.94s" begin="-1.29s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.36" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.08" cy="-1.08" rx="1.08" ry="0.60" transform="rotate(-35 -1.08 -1.08)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(564.80, 188.56)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0.75,-111.85; -0.41,-248.56" dur="9.87s" begin="-3.62s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.87s" begin="-3.62s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="8.39" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.68" cy="-2.68" rx="2.68" ry="1.51" transform="rotate(-35 -2.68 -2.68)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1277.11, 53.00)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 23.89,-50.85; -13.14,-113.00" dur="9.42s" begin="-7.79s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.42s" begin="-7.79s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.73" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.84" cy="-1.84" rx="1.84" ry="1.03" transform="rotate(-35 -1.84 -1.84)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(303.40, 199.47)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -11.32,-116.76; 6.23,-259.47" dur="10.37s" begin="-8.23s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.37s" begin="-8.23s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.00" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.64" cy="-0.64" rx="0.64" ry="0.36" transform="rotate(-35 -0.64 -0.64)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1319.86, 86.43)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -22.15,-65.89; 12.18,-146.43" dur="5.97s" begin="-4.89s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="5.97s" begin="-4.89s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.79" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.89" cy="-0.89" rx="0.89" ry="0.50" transform="rotate(-35 -0.89 -0.89)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1098.64, 96.12)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 22.50,-70.25; -12.37,-156.12" dur="9.41s" begin="-6.79s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.41s" begin="-6.79s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.75" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.48" cy="-2.48" rx="2.48" ry="1.39" transform="rotate(-35 -2.48 -2.48)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(370.04, 117.05)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -18.81,-79.67; 10.35,-177.05" dur="10.47s" begin="-6.95s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.47s" begin="-6.95s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.11" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.67" cy="-0.67" rx="0.67" ry="0.38" transform="rotate(-35 -0.67 -0.67)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1057.82, 61.43)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0.27,-54.64; -0.15,-121.43" dur="10.28s" begin="-1.13s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.28s" begin="-1.13s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="6.22" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.99" cy="-1.99" rx="1.99" ry="1.12" transform="rotate(-35 -1.99 -1.99)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(574.98, 201.09)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -8.56,-117.49; 4.71,-261.09" dur="11.72s" begin="-5.97s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="11.72s" begin="-5.97s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.97" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.91" cy="-1.91" rx="1.91" ry="1.07" transform="rotate(-35 -1.91 -1.91)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1245.93, 236.57)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -5.38,-133.46; 2.96,-296.57" dur="9.38s" begin="-1.12s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.38s" begin="-1.12s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.64" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.48" cy="-1.48" rx="1.48" ry="0.84" transform="rotate(-35 -1.48 -1.48)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1037.75, 214.25)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -21.86,-123.41; 12.02,-274.25" dur="9.62s" begin="-1.78s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.62s" begin="-1.78s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.06" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.66" cy="-0.66" rx="0.66" ry="0.37" transform="rotate(-35 -0.66 -0.66)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(913.49, 40.19)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 2.78,-45.09; -1.53,-100.19" dur="9.18s" begin="-4.20s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.18s" begin="-4.20s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.15" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.69" cy="-0.69" rx="0.69" ry="0.39" transform="rotate(-35 -0.69 -0.69)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1099.85, 87.46)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -23.07,-66.36; 12.69,-147.46" dur="9.03s" begin="-3.94s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.03s" begin="-3.94s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.41" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.41" cy="-1.41" rx="1.41" ry="0.79" transform="rotate(-35 -1.41 -1.41)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1330.34, 35.83)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -0.29,-43.13; 0.16,-95.83" dur="10.69s" begin="-7.25s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.69s" begin="-7.25s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="8.11" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.59" cy="-2.59" rx="2.59" ry="1.46" transform="rotate(-35 -2.59 -2.59)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(577.04, 199.05)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 15.94,-116.57; -8.77,-259.05" dur="10.20s" begin="-3.71s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.20s" begin="-3.71s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="6.93" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.22" cy="-2.22" rx="2.22" ry="1.25" transform="rotate(-35 -2.22 -2.22)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(107.32, 122.49)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -13.09,-82.12; 7.20,-182.49" dur="7.65s" begin="-4.40s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.65s" begin="-4.40s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.28" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.37" cy="-1.37" rx="1.37" ry="0.77" transform="rotate(-35 -1.37 -1.37)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1258.00, 217.63)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 3.30,-124.93; -1.82,-277.63" dur="10.14s" begin="-1.13s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.14s" begin="-1.13s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.49" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.44" cy="-1.44" rx="1.44" ry="0.81" transform="rotate(-35 -1.44 -1.44)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(956.97, 51.95)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -15.70,-50.38; 8.64,-111.95" dur="11.58s" begin="-6.72s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="11.58s" begin="-6.72s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.24" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.04" cy="-1.04" rx="1.04" ry="0.58" transform="rotate(-35 -1.04 -1.04)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(937.37, 130.84)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 21.15,-85.88; -11.63,-190.84" dur="9.36s" begin="-6.93s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.36s" begin="-6.93s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="6.01" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.92" cy="-1.92" rx="1.92" ry="1.08" transform="rotate(-35 -1.92 -1.92)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(994.51, 49.60)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -6.09,-49.32; 3.35,-109.60" dur="7.86s" begin="-3.19s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.86s" begin="-3.19s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.57" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.42" cy="-2.42" rx="2.42" ry="1.36" transform="rotate(-35 -2.42 -2.42)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(462.21, 227.48)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -17.76,-129.36; 9.77,-287.48" dur="11.83s" begin="-3.81s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="11.83s" begin="-3.81s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.38" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.36" cy="-2.36" rx="2.36" ry="1.33" transform="rotate(-35 -2.36 -2.36)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(120.71, 260.61)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 7.35,-144.27; -4.04,-320.61" dur="6.15s" begin="-4.56s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.15s" begin="-4.56s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.43" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.74" cy="-1.74" rx="1.74" ry="0.98" transform="rotate(-35 -1.74 -1.74)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(354.21, 31.93)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 14.68,-41.37; -8.07,-91.93" dur="9.58s" begin="-3.90s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.58s" begin="-3.90s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.16" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.65" cy="-1.65" rx="1.65" ry="0.93" transform="rotate(-35 -1.65 -1.65)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(317.96, 87.73)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 8.83,-66.48; -4.85,-147.73" dur="9.49s" begin="-1.36s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.49s" begin="-1.36s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="7.95" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.54" cy="-2.54" rx="2.54" ry="1.43" transform="rotate(-35 -2.54 -2.54)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(746.75, 35.54)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -3.61,-42.99; 1.98,-95.54" dur="10.50s" begin="-10.00s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.50s" begin="-10.00s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="6.08" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.95" cy="-1.95" rx="1.95" ry="1.09" transform="rotate(-35 -1.95 -1.95)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(186.45, 57.16)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 16.84,-52.72; -9.26,-117.16" dur="8.54s" begin="-6.68s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.54s" begin="-6.68s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.77" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.89" cy="-0.89" rx="0.89" ry="0.50" transform="rotate(-35 -0.89 -0.89)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1221.30, 209.84)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -22.96,-121.43; 12.63,-269.84" dur="10.52s" begin="-5.17s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="10.52s" begin="-5.17s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.53" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.13" cy="-1.13" rx="1.13" ry="0.64" transform="rotate(-35 -1.13 -1.13)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(730.40, 130.61)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -13.54,-85.77; 7.45,-190.61" dur="7.69s" begin="-3.38s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.69s" begin="-3.38s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.30" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.74" cy="-0.74" rx="0.74" ry="0.41" transform="rotate(-35 -0.74 -0.74)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(149.19, 225.41)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -19.52,-128.44; 10.74,-285.41" dur="8.44s" begin="-3.36s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="8.44s" begin="-3.36s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.43" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.42" cy="-1.42" rx="1.42" ry="0.80" transform="rotate(-35 -1.42 -1.42)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(884.84, 107.47)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; -10.04,-75.36; 5.52,-167.47" dur="12.39s" begin="-3.26s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="12.39s" begin="-3.26s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.75" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.52" cy="-1.52" rx="1.52" ry="0.85" transform="rotate(-35 -1.52 -1.52)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(212.99, 242.53)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 11.32,-136.14; -6.23,-302.53" dur="6.88s" begin="-2.94s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.88s" begin="-2.94s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.63" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.84" cy="-0.84" rx="0.84" ry="0.47" transform="rotate(-35 -0.84 -0.84)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(888.33, 82.16)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 1.46,-63.97; -0.80,-142.16" dur="9.16s" begin="-4.65s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="9.16s" begin="-4.65s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.61" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.48" cy="-1.48" rx="1.48" ry="0.83" transform="rotate(-35 -1.48 -1.48)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1230.57, 219.37)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 22.48,-125.71; -12.37,-279.37" dur="6.92s" begin="-3.74s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.92s" begin="-3.74s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.11" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.00" cy="-1.00" rx="1.00" ry="0.56" transform="rotate(-35 -1.00 -1.00)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(664.44, 189.30)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 8.00,-112.19; -4.40,-249.30" dur="6.38s" begin="-0.71s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.38s" begin="-0.71s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="3.12" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.00" cy="-1.00" rx="1.00" ry="0.56" transform="rotate(-35 -1.00 -1.00)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1247.90, 251.00)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 17.17,-139.95; -9.44,-311.00" dur="6.13s" begin="-0.89s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="6.13s" begin="-0.89s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.88" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.56" cy="-1.56" rx="1.56" ry="0.88" transform="rotate(-35 -1.56 -1.56)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(359.35, 142.56)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 8.44,-91.15; -4.64,-202.56" dur="7.24s" begin="-7.15s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.24s" begin="-7.15s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.31" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.74" cy="-0.74" rx="0.74" ry="0.41" transform="rotate(-35 -0.74 -0.74)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(790.48, 187.84)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 21.11,-111.53; -11.61,-247.84" dur="7.92s" begin="-2.43s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.92s" begin="-2.43s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="2.52" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-0.80" cy="-0.80" rx="0.80" ry="0.45" transform="rotate(-35 -0.80 -0.80)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(210.79, 61.00)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 24.00,-54.45; -13.20,-121.00" dur="5.67s" begin="-4.84s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="5.67s" begin="-4.84s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="5.08" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.63" cy="-1.63" rx="1.63" ry="0.91" transform="rotate(-35 -1.63 -1.63)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(657.49, 52.48)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0.24,-50.62; -0.13,-112.48" dur="7.80s" begin="-6.57s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.80s" begin="-6.57s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="4.25" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-1.36" cy="-1.36" rx="1.36" ry="0.77" transform="rotate(-35 -1.36 -1.36)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+    <g transform="translate(1163.29, 229.85)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 9.71,-130.43; -5.34,-289.85" dur="7.47s" begin="-3.70s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.82;0.82;0" keyTimes="0;0.14;0.84;1" dur="7.47s" begin="-3.70s" repeatCount="indefinite" />
+        <circle cx="0" cy="0" r="8.48" fill="url(#bubbleGrad)" stroke="#A5F3FC" stroke-width="0.85" stroke-opacity="0.72" />
+        <ellipse cx="-2.71" cy="-2.71" rx="2.71" ry="1.53" transform="rotate(-35 -2.71 -2.71)" fill="#FFFFFF" opacity="0.85" />
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(700, 138)">
+    <rect x="-295" y="-58" width="590" height="116" rx="20" fill="#041829" fill-opacity="0.92" stroke="#FBBF24" stroke-width="1.8" />
+    <text x="0" y="-22" text-anchor="middle" fill="#FDE047" font-family="'DejaVu Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="bold" letter-spacing="2.4">EXPEDITIONS &amp; PRODUCTION BUILDS</text>
+    <text x="0" y="12" text-anchor="middle" fill="#FFFFFF" font-family="'DejaVu Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="bold">Internships, Startups &amp; Flagship Projects</text>
+    <text x="0" y="38" text-anchor="middle" fill="#7DD3FC" font-family="'DejaVu Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Healthcare Platforms • Full-Stack E-Commerce • AI Medical Vision • Legal &amp; AgriTech</text>
+  </g>
+</svg>

@@ -1,30 +1,83 @@
-## Hi, I'm Nikhil
+<div align="center">
 
-👨‍💻 CSE Student @ JDCOEM <br/>
-🚀 Tech | Design | Startups <br/>
-🎯 Building Clothgems <br/>
-📸 Capturing life #ThroughMyLens <br/>
-🌟 Learning. Creating. Evolving. (link- https://www.linkedin.com/in/nikhilrathods/ )
+<!-- Scene 1: Animated 2D Anime Underwater Surface, Fisherman Boat, Captain Scuba-Cat, Sea Turtle, Crab & Coral Reef -->
+<img src="./assets/01-abyssal-surface-hero.svg" width="100%" alt="Nikhil Rathod Underwater Anime Profile Hero" />
 
+<!-- Interactive Animated Bioluminescent Social Pearl Badges -->
+<p>
+  <a href="https://www.linkedin.com/in/nikhilrathods"><img src="./assets/social-linkedin.svg" width="220" alt="LinkedIn 20,000+ Followers" /></a>
+  <a href="https://github.com/Nikhil-Captainn"><img src="./assets/social-github.svg" width="220" alt="GitHub Nikhil-Captainn" /></a>
+  <a href="https://www.codechef.com/users/nikhil_captain"><img src="./assets/social-codechef.svg" width="220" alt="CodeChef 1000+ Solved" /></a>
+</p>
+<p>
+  <a href="https://picksystore.com"><img src="./assets/social-pickystore.svg" width="220" alt="Founder PicksyStore" /></a>
+  <a href="https://drive.google.com/file/d/1R5OokdQN5kZyrHr-2WRNvg4J76KbVKAb/view?usp=drivesdk"><img src="./assets/social-resume.svg" width="220" alt="Official Resume PDF" /></a>
+  <a href="mailto:nrathod2807@gmail.com"><img src="./assets/social-email.svg" width="220" alt="Email Nikhil Rathod" /></a>
+</p>
 
+<!-- Scene 2: Underwater Glass-Dome Reef Home with Living Animated Cat & Developer Mission Terminal -->
+<img src="./assets/02-underwater-cat-habitat.svg" width="100%" alt="Captain Reef Home and Developer Profile" />
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Nikhil_captainn) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Nikhil_captainn) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nikhilrathods) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/nikhil_Rathod) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Nikhil_rathod) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/Nikhil_rathod) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Nikhil_rathod) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@nikhil_rathod) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nikhilcaptain28@gmail.com) 
+<!-- Scene 3: Bioluminescent Coral Tech Stack Ecosystem -->
+<img src="./assets/03-bioluminescent-tech-reef.svg" width="100%" alt="Technical Stack and Core Computer Science" />
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=plastic&logo=r&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=plastic&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=plastic&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=plastic&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=plastic&logo=ejs&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=plastic&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=plastic&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=plastic&logo=nodemon&logoColor=%BBDEAD) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=plastic&logo=Meta&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=plastic&logo=amd&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=plastic&logo=battle.net&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=plastic&logo=ea&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=plastic&logo=epicgames&logoColor=white) ![Sidequest](https://img.shields.io/badge/sidequest-%23101227.svg?style=plastic&logo=sidequest&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=plastic&logo=riotgames&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=plastic&logo=Playstation&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=plastic) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=plastic&logo=Itch.io&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=plastic&logo=steam&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=plastic&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=plastic&logo=unrealengine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=nikhil-captainn&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=nikhil-captainn&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhil-captainn&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!-- Scene 4: Sunken Explorer Galleon & Glowing Treasure Chest Banner -->
+<img src="./assets/04-sunken-galleon-expeditions.svg" width="100%" alt="Internships and Flagship Builds" />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=nikhil-captainn&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=nikhil-captainn&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### Internships & Industry Experience
+
+| Role | Organization | Mode & Period | Key Engineering Contributions |
+| :--- | :--- | :--- | :--- |
+| **Software & Web Developer Intern** | **Teztecch** *(Nagpur)* | Onsite • Current (2026) | Engineering the multi-speciality **Teztecch HealthCare** web application featuring interactive 3D satellite & floor-by-floor campus maps, a 3-step appointment wizard, a 6-tab patient portal, and a live multi-API medical newsroom. |
+| **Data Analyst Intern** | **Raymond** *(Yavatmal)* | Onsite • Jan 2026 – Apr 2026 | Executed structured dataset preparation, analytical modeling, and business intelligence insights in an enterprise onsite environment. |
+| **MERN Stack Development Intern** | **CodeC** | Remote • Dec 2025 – Feb 2026 | Built responsive full-stack web applications covering React interfaces, RESTful backend APIs, and MongoDB database workflows. |
+| **Software Development Intern** | **Codeveda Technologies** | Remote • Dec 2024 – Feb 2025 | Engineered responsive frontend web interfaces, interactive UI/UX prototypes, and full-stack clones using HTML, CSS, JavaScript, and modern design patterns. |
 
 ---
-[![](https://visitcount.itsvg.in/api?id=nikhil-captainn&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with nikhil ( https://haha.nikhil.in ) -->
+### Ventures & Flagship Projects
+
+| Project | Role & Impact | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **PicksyStore (`PicksyStore.com`)** | **Founder & Full-Stack Architect** — Real-world Indian e-commerce & partner-growth marketplace supporting product discovery, partner operations, pricing, order processing, and administrative dashboards. | React, JavaScript, Node.js, Express, MongoDB, Firebase, Razorpay, Vercel, Render | [Visit PicksyStore](https://picksystore.com) |
+| **Teztecch HealthCare** | **Healthcare Web Platform** — Pan-India multi-speciality hospital network showcase with 3D satellite maps, 5-tab doctor portfolios, symptom router, health packages, and digital UHID portal. | React, Vite, CSS3, Lucide, Multi-API | [Live Preview](https://teztecch-healthcare.vercel.app) • [Repository](https://github.com/Nikhil-Captainn/teztecch-healthcare) |
+| **HealthLens** | **AI Medical Diagnostics** — Automated chest disease detection framework using deep learning (VGG16, 91.31% test accuracy) and computer vision for chest X-ray analysis and automated reporting. | Python, TensorFlow, Computer Vision, Flask, React, Vercel, Render | [Live Preview](https://health-lens-tau.vercel.app) • [Repository](https://github.com/Nikhil-Captainn/HealthLens) |
+| **AgroTech Insight** | **Smart India Hackathon (SIH) Semi-Finalist** — Multilingual AI crop health scanner recommending optimal crops and fertilizers based on soil, climate, and regional data. | Python, Machine Learning, Web Stack | [GitHub](https://github.com/Nikhil-Captainn) |
+| **LawVerse** | **Civic & Legal Tech** — Web platform translating complex Indian laws into clear, accessible language for everyday users. | HTML5, CSS3, JavaScript | [GitHub](https://github.com/Nikhil-Captainn) |
+| **RideFix UI Revamp** | **UX/UI Case Study** — Redesigned ride-hailing booking, live tracking, and accessibility flows for clarity and speed. | Figma, User Research, Prototyping | [GitHub](https://github.com/Nikhil-Captainn) |
+
+---
+
+<div align="center">
+
+<!-- Scene 5: Abyssal Leadership, Achievements & Recognition Reef -->
+<img src="./assets/05-abyssal-leadership-reef.svg" width="100%" alt="Leadership, Honors and Achievements" />
+
+</div>
+
+### Certifications & Credentials
+
+- **MERN Stack Development Internship Certificate** — CodeC (2026)
+- **Data Science & Analytics** — HP LIFE (2025)
+- **Intermediate Python** — Coursera (2025)
+- **LinkedIn Certified Marketing Insider & LinkedIn Insider Contributor** — LinkedIn (20,000+ Followers)
+- **CCBP 4.0 Tech Management** — NxtWave (2024)
+- **The Joy of Computing using Python** — NPTEL (2026)
+
+---
+
+<div align="center">
+
+### Live GitHub Telemetry
+
+![Nikhil's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nikhil-Captainn&show_icons=true&theme=tokyonight&bg_color=041527&title_color=67E8F9&icon_color=2DD4BF&text_color=E2E8F0&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nikhil-Captainn&layout=compact&theme=tokyonight&bg_color=041527&title_color=67E8F9&text_color=E2E8F0&hide_border=true)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Nikhil-Captainn&theme=tokyonight&background=041527&ring=22D3EE&fire=FBBF24&currStreakLabel=67E8F9&hide_border=true)](https://git.io/streak-stats)
+
+<!-- Scene 6: Midnight Trench Sleeping Cat in Giant Pearl Clam Footer -->
+<img src="./assets/06-midnight-trench-footer.svg" width="100%" alt="Nikhil Rathod Deep Sea Footer" />
+
+</div>
