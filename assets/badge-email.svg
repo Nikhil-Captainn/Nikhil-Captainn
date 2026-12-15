@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 76" width="210" height="76" role="img" aria-label="Email Nikhil">
+  <title>Email Nikhil</title>
+  <style>
+    .arrow{transition:transform .2s}
+    .bg{animation:none}
+  </style>
+  <rect width="210" height="76" rx="14" fill="#15171C"/>
+  <rect x="0" y="0" width="5" height="76" rx="2" fill="#E8512A"/>
+  <g transform="translate(18 22) scale(1.35)"><path d="M3 6h18v12H3V6zm0 0l9 7 9-7" fill="none" stroke="#F4F0E8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="62" y="31" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" letter-spacing=".16em" fill="#A9A395">EMAIL</text>
+  <text x="62" y="53" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="700" fill="#F4F0E8">nrathod2807@gmail.com</text>
+  <text x="194" y="26" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#E8512A" text-anchor="end">↗</text>
+</svg>

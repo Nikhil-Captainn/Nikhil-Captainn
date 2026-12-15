@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Thanks for stopping by.">
+  <title>Thanks for stopping by</title>
+  <style>
+    .dot{animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect width="1000" height="150" rx="18" fill="#15171C"/>
+  <text x="500" y="70" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif" font-size="34" font-style="italic" fill="#F4F0E8">Thanks for stopping by.</text>
+  <text x="500" y="104" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" letter-spacing=".18em" fill="#A9A395">BUILT IN NAGPUR  ·  SHIPPED EVERYWHERE</text>
+  <circle class="dot" cx="500" cy="126" r="4" fill="#E8512A"/>
+</svg>
