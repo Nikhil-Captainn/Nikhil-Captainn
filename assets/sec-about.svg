@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64" role="img" aria-label="About">
-  <title>About</title>
-  <rect width="1000" height="64" rx="12" fill="#F4F0E8"/>
-  <rect x=".5" y=".5" width="999" height="63" rx="12" fill="none" stroke="#D8D0BE"/>
-  <rect x="0" y="0" width="6" height="64" fill="#E8512A"/>
-  <text x="36" y="40" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#E8512A">01</text>
-  <text x="74" y="43" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif" font-size="30" font-weight="700" fill="#15171C" letter-spacing="-.01em">About</text>
-  <text x="968" y="38" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" letter-spacing=".12em" fill="#7A7466" text-anchor="end">WHO I AM</text>
-</svg>
