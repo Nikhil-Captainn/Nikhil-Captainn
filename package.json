@@ -1,0 +1,6 @@
+{
+  "name": "nikhil-live",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}
